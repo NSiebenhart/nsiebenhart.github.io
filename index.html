@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+// Opens in Spanish with ?lang=es, or if the visitor chose it before
+(function(){var l=new URLSearchParams(location.search).get('lang');
+try{l=l||localStorage.getItem('lang')}catch(e){}
+if(l==='es')document.documentElement.lang='es'})();
+</script>
+<title>Ignacio A. Siebenhart | Grassland and dryland ecology</title>
+<meta name="description" content="Ignacio A. Siebenhart studies grassland and dryland ecology, standing dead biomass and the carbon cycle at IFEVA, University of Buenos Aires and CONICET, Argentina.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/schibsted-grotesk/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/literata/index.css">
+<style>
+/* ---------- Colours: change them here ---------- */
+:root{
+  --sky:#c3d5dc; --ink:#1d302b; --live:#4f7a3a; --straw:#d9a93a;
+  --old:#8f877b; --soil:#b9a88b; --link:#1f5c4a; --line:#cfd6d3;
+  --head:"Schibsted Grotesk Variable",Arial,sans-serif;
+  --body:"Literata Variable",Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:1.0625rem/1.65 var(--body)}
+a{color:var(--link);text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+h1,h2,h3,nav,button{font-family:var(--head)}
+h1,h2,h3{line-height:1.15;text-wrap:balance;margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+/* ---------- Top ---------- */
+.top{background:var(--sky)}
+nav.wrap{display:flex;align-items:center;flex-wrap:wrap;gap:6px 26px;padding-top:22px;font-weight:600;font-size:1rem}
+nav a{color:var(--ink);text-decoration:none;padding:4px 0}
+nav a:hover{text-decoration:underline}
+.intro{padding-top:56px;padding-bottom:8px}
+h1{font-size:clamp(2.5rem,7vw,4.75rem);font-weight:750;letter-spacing:-.03em}
+.intro p{max-width:36em;font-size:1.25rem;line-height:1.5;margin:20px 0 0}
+#tussock{display:block;width:100%;height:clamp(300px,42vw,500px)}
+#tussock g{transition:opacity .25s}
+#tussock .dim{opacity:.13}
+
+/* ---------- Compartment buttons ---------- */
+.key{background:var(--soil)}
+.key .wrap{display:grid;grid-template-columns:auto 1fr;gap:12px 32px;align-items:center;padding-top:18px;padding-bottom:22px}
+.key div div{display:flex;flex-wrap:wrap;gap:8px}
+button{font-size:1rem;font-weight:600;color:var(--ink);background:#fff;border:2px solid var(--ink);padding:9px 14px;min-height:44px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:#fff}
+#note{margin:0;min-height:3.3em;display:flex;align-items:center;max-width:34em}
+
+/* ---------- Sections ---------- */
+section{padding:72px 0 0}
+section>.wrap{display:grid;grid-template-columns:210px minmax(0,1fr);gap:20px 48px}
+h2{font-size:1.75rem;font-weight:700;letter-spacing:-.015em}
+h3{font-size:1.25rem;font-weight:700}
+.main>*{max-width:40em}
+.main>:first-child,.main>:first-child+[lang=es]{margin-top:0}
+/* Language: each text is written twice, lang="en" and lang="es", and only one is shown */
+html[lang=en] body [lang=es]:not([data-keep]),html[lang=es] body [lang=en]:not([data-keep]){display:none}
+#lang{margin-left:auto;padding:6px 12px;background:none}
+.pubs{list-style:none;margin:0;padding:0}
+.pubs li{padding:0 0 22px;margin:0 0 22px;border-bottom:1px solid var(--line)}
+.pubs li:last-child{border:0}
+.pubs h3{font-size:1.125rem;line-height:1.35}
+.pubs p{margin:6px 0 0}
+img{max-width:100%;height:auto;display:block}
+#about>.wrap{grid-template-columns:300px minmax(0,1fr);align-items:center}
+#about h2{margin-bottom:16px}
+.wide{width:100%;height:clamp(260px,44vw,620px);object-fit:cover;margin-bottom:40px}
+article{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:20px 40px;padding-bottom:56px}
+article:last-child{padding-bottom:0}
+article.map{grid-template-columns:minmax(0,1fr)}
+article.map>div{max-width:40em}
+article p{margin:12px 0 0}
+figure{margin:0}
+figcaption{font-size:.9375rem;line-height:1.45;margin-top:8px}
+footer{margin-top:72px;border-top:1px solid var(--line);padding:22px 0 40px}
+@media(max-width:760px){
+  .key .wrap,section>.wrap,#about>.wrap,article{grid-template-columns:minmax(0,1fr)}
+  .photo{width:240px}
+  section{padding-top:52px}.intro{padding-top:36px}.intro p{font-size:1.125rem}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <nav class="wrap" aria-label="Main">
+    <a href="#about"><span lang="en">About</span><span lang="es">Sobre mí</span></a>
+    <a href="#research"><span lang="en">Research</span><span lang="es">Investigación</span></a>
+    <a href="#achala"><span lang="en">Pampa de Achala</span><span lang="es">Pampa de Achala</span></a>
+    <a href="#publications"><span lang="en">Publications</span><span lang="es">Publicaciones</span></a>
+    <a href="#teaching"><span lang="en">Education and teaching</span><span lang="es">Formación y docencia</span></a>
+    <a href="#contact"><span lang="en">Collaborate</span><span lang="es">Colaborar</span></a>
+    <button type="button" id="lang" lang="es" data-keep>Español</button>
+  </nav>
+  <div class="wrap intro">
+    <h1>Ignacio A. Siebenhart</h1>
+    <p lang="en">I study grassland ecology, with a focus on standing dead biomass and its role in the carbon cycle.</p>
+    <p lang="es">Estudio ecología de pastizales, con foco en el material muerto en pie y su papel en el ciclo del carbono.</p>
+  </div>
+  <svg id="tussock" viewBox="0 0 1200 460" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Drawing of tussock grasses with green live leaves, straw-coloured standing dead leaves and litter on the ground"></svg>
+</header>
+<div class="key"><div class="wrap">
+  <div>
+    <button type="button" data-part="live" aria-pressed="false"><span lang="en">Live</span><span lang="es">Vivo</span></button>
+    <button type="button" data-part="dead" aria-pressed="false"><span lang="en">Standing dead</span><span lang="es">Muerto en pie</span></button>
+    <button type="button" data-part="litter" aria-pressed="false"><span lang="en">Litter</span><span lang="es">Broza</span></button>
+  </div>
+  <p id="note" aria-live="polite"></p>
+</div></div>
+
+<main>
+<section id="about"><div class="wrap">
+  <img class="photo" src="portrait.jpg" width="640" height="800" alt="Ignacio Siebenhart in the tussock grasslands of Pampa de Achala" data-en="Ignacio Siebenhart in the tussock grasslands of Pampa de Achala" data-es="Ignacio Siebenhart en los pastizales de Pampa de Achala">
+  <div class="main">
+    <h2 lang="en">About</h2>
+    <h2 lang="es">Sobre mí</h2>
+    <p lang="en">I am a grassland ecologist and <a href="https://www.conicet.gov.ar/">CONICET</a> doctoral fellow at <a href="http://www.ifeva.edu.ar/">IFEVA</a>, <a href="https://www.agro.uba.ar/">Faculty of Agronomy, University of Buenos Aires</a>, Argentina.</p>
+    <p lang="en">I am interested in the ecosystem functioning of grasslands, and in how plants, climate, fire and grazing regulate carbon storage, transfer and recycling, from individual leaves and tillers to global patterns across continents.</p>
+    <p lang="es">Soy ecólogo de pastizales y becario doctoral de <a href="https://www.conicet.gov.ar/">CONICET</a> en el <a href="http://www.ifeva.edu.ar/">IFEVA</a>, <a href="https://www.agro.uba.ar/">Facultad de Agronomía, Universidad de Buenos Aires</a>, Argentina.</p>
+    <p lang="es">Me interesa el funcionamiento ecosistémico de los pastizales, y cómo las plantas, el clima, el fuego y el pastoreo regulan el almacenamiento, la transferencia y el reciclaje de carbono, desde hojas y macollos individuales hasta patrones globales entre continentes.</p>
+    <p lang="en">My main focus is <strong>standing dead biomass</strong>: the leaves, sheaths and culms of grasses that have died but remain standing. It can make up most of the aboveground biomass of a grassland, yet we still know little about how it is formed, how long it persists and how it is recycled. I want to understand its role in the functioning of these ecosystems.</p>
+    <p lang="es">Mi tema principal es el <strong>material muerto en pie</strong>: las hojas, vainas y cañas de los pastos que murieron pero siguen en pie. Puede ser la mayor parte de la biomasa aérea de un pastizal, y sin embargo todavía sabemos poco sobre cómo se genera, cuánto persiste y cómo se recicla. Quiero entender su papel en el funcionamiento de estos ecosistemas.</p>
+    <p lang="en">I work at the interface between field ecology and global data. Field experiments and monitoring help me understand the mechanisms, and data from many sites help me ask how general they are.</p>
+    <p lang="es">Trabajo en la interfaz entre la ecología de campo y los datos globales. Los experimentos y monitoreos a campo me ayudan a entender los mecanismos, y los datos de muchos sitios a preguntarme qué tan generales son.</p>
+  </div>
+</div></section>
+
+<section id="research"><div class="wrap">
+  <h2 lang="en">Research</h2>
+  <h2 lang="es">Investigación</h2>
+  <div class="items">
+    <article>
+      <div>
+        <h3 lang="en">From tillers to ecosystems</h3>
+        <h3 lang="es">De los macollos al ecosistema</h3>
+        <p lang="en">How does standing dead biomass accumulate? In Pampa de Achala, with Lucio Biancari, Martín Oesterheld, Pedro Tognetti and Amy Austin, we marked tillers, the individual shoots that make up a tussock, of the grass <em>Poa stuckertii</em>. We followed the birth, death and fall of their leaves for 20 months and related them to the biomass of the whole grassland.</p>
+        <p lang="es">¿Cómo se acumula el material muerto en pie? En Pampa de Achala, con Lucio Biancari, Martín Oesterheld, Pedro Tognetti y Amy Austin, marcamos macollos, los brotes que forman una mata, del pasto <em>Poa stuckertii</em>. Seguimos la producción, la senescencia y la caída de sus hojas durante 20 meses y las relacionamos con la biomasa de todo el pastizal.</p>
+        <p lang="en">A leaf stays alive for about 5 months on average, but remains standing dead for more than a year and a half. As a result, there is over three times more standing dead than live biomass.</p>
+        <p lang="es">Una hoja permanece viva unos 5 meses en promedio, pero queda muerta en pie más de un año y medio. Por eso hay más del triple de biomasa muerta en pie que de biomasa viva.</p>
+        <p lang="en"><a href="https://doi.org/10.1111/jvs.70207">Read the paper in Journal of Vegetation Science</a></p>
+        <p lang="es"><a href="https://doi.org/10.1111/jvs.70207">Leer el paper en Journal of Vegetation Science</a></p>
+      </div>
+      <figure><img src="tillers.jpg" width="900" height="936" loading="lazy" alt="Ignacio sitting among tussocks holding a bunch of tillers, with a field sheet beside him" data-en="Ignacio sitting among tussocks holding a bunch of tillers, with a field sheet beside him" data-es="Ignacio sentado entre las matas con un puñado de macollos y una planilla de campo al lado"><figcaption><span lang="en">Counting tillers of <em>Poa stuckertii</em>.</span><span lang="es">Conteo de macollos de <em>Poa stuckertii</em>.</span></figcaption></figure>
+    </article>
+    <article>
+      <div>
+        <h3 lang="en">Photodegradation of standing dead litter</h3>
+        <h3 lang="es">Fotodegradación del material muerto en pie</h3>
+        <p lang="en">Can sunlight break down dead leaves while they are still standing? With Agustín Sarquis, Marcela Méndez and Amy Austin, we left leaves of two dominant grasses, <em>Poa stuckertii</em> and <em>Deyeuxia hieronymi</em>, under filters that let through different parts of sunlight.</p>
+        <p lang="es">¿Puede el sol descomponer las hojas muertas cuando todavía están en pie? Con Agustín Sarquis, Marcela Méndez y Amy Austin expusimos hojas de dos pastos dominantes, <em>Poa stuckertii</em> y <em>Deyeuxia hieronymi</em>, bajo filtros que dejan pasar distintas partes de la luz solar.</p>
+        <p lang="en">Sunlight accelerated decomposition in both species. In <em>Deyeuxia hieronymi</em> it also stimulated microbial activity, a process known as photofacilitation.</p>
+        <p lang="es">La radiación solar aceleró la descomposición en ambas especies. En <em>Deyeuxia hieronymi</em> también estimuló la actividad microbiana, un proceso conocido como fotofacilitación.</p>
+        <p lang="en"><a href="https://doi.org/10.64898/2026.03.06.709891">Read the preprint on bioRxiv</a></p>
+        <p lang="es"><a href="https://doi.org/10.64898/2026.03.06.709891">Leer el preprint en bioRxiv</a></p>
+      </div>
+      <figure><img src="photodegradation.jpg" width="792" height="990" loading="lazy" alt="Ignacio setting up an iron frame with litterbags covered by clear and red filters" data-en="Ignacio setting up an iron frame with litterbags covered by clear and red filters" data-es="Ignacio instalando una percha de hierro con bolsitas de descomposición cubiertas por filtros transparentes y rojos"><figcaption><span lang="en">Litterbags hung at the height of standing dead material. The red filters block ultraviolet and blue-green light, the clear ones let visible light through.</span><span lang="es">Bolsitas de descomposición colgadas a la altura del material muerto en pie. Los filtros rojos bloquean la luz ultravioleta y la azul-verde, los transparentes dejan pasar la luz visible.</span></figcaption></figure>
+    </article>
+    <article>
+      <div>
+        <h3 lang="en">Decomposition of standing dead biomass</h3>
+        <h3 lang="es">Descomposición del material muerto en pie</h3>
+        <p lang="en">Does dead material decompose in the same way when it is standing as when it is on the ground? In my doctoral thesis I use litterbags to compare both positions.</p>
+        <p lang="es">¿Se descompone igual el material muerto en pie que el que está en el suelo? En mi tesis doctoral uso bolsitas de descomposición para comparar ambas posiciones.</p>
+        <p lang="en">I also ask whether the time spent standing has a legacy effect on later decomposition, and what this means for the carbon balance of the grassland.</p>
+        <p lang="en">Publication in preparation.</p>
+        <p lang="es">También me pregunto si el tiempo que pasa en pie deja un legado en su descomposición posterior, y qué significa esto para el balance de carbono del pastizal.</p>
+        <p lang="es">Publicación en preparación.</p>
+      </div>
+      <figure><img src="litterbags.jpg" width="900" height="933" loading="lazy" alt="Litterbags with dead plant material hanging from an iron frame inside a tussock" data-en="Litterbags with dead plant material hanging from an iron frame inside a tussock" data-es="Bolsitas con material muerto colgadas de una percha de hierro dentro de una mata"><figcaption><span lang="en">Litterbags in the standing position, inside a tussock.</span><span lang="es">Bolsitas de descomposición en pie, dentro de una mata.</span></figcaption></figure>
+    </article>
+    <article class="map">
+      <div>
+        <h3 lang="en">Litter decomposition in global drylands</h3>
+        <h3 lang="es">Descomposición en las zonas áridas del mundo</h3>
+        <p lang="en">What controls decomposition in drylands? I took part in building <a href="https://doi.org/10.5281/zenodo.6600345">aridec</a>, an open database that brings together decomposition studies from aridlands worldwide, and we used field data from six continents to map decomposition rates.</p>
+        <p lang="es">¿Qué controla la descomposición en las zonas áridas? Participé en la construcción de <a href="https://doi.org/10.5281/zenodo.6600345">aridec</a>, una base de datos abierta que reúne estudios de descomposición de zonas áridas de todo el mundo, y usamos datos de campo de seis continentes para mapear las tasas de descomposición.</p>
+        <p lang="en">We found that aridity alone is not a good predictor of decomposition rates. Mean annual temperature, precipitation variability, cloud cover and the synchrony between the warm and the wet season explained them better. Decomposition is faster in monsoonal climates, where rain falls in the warm season.</p>
+        <p lang="en">This means that aridity limits how much plants grow, but not necessarily how fast carbon is released. Models based only on water availability may underestimate decomposition and overestimate carbon storage in drylands.</p>
+        <p lang="es">Encontramos que la aridez por sí sola no es un buen predictor de las tasas de descomposición. Las explicaron mejor la temperatura media anual, la variabilidad de la precipitación, la nubosidad y la sincronía entre la estación cálida y la húmeda. La descomposición es más rápida en climas monzónicos, donde llueve en la estación cálida.</p>
+        <p lang="es">Esto significa que la aridez limita cuánto crecen las plantas, pero no necesariamente qué tan rápido se libera el carbono. Los modelos basados solo en la disponibilidad de agua pueden subestimar la descomposición y sobrestimar el almacenamiento de carbono en zonas áridas.</p>
+        <p lang="en"><a href="https://doi.org/10.1111/gcb.70966">Read the paper in Global Change Biology</a></p>
+        <p lang="es"><a href="https://doi.org/10.1111/gcb.70966">Leer el paper en Global Change Biology</a></p>
+      </div>
+      <figure><img src="drylands-map.jpg" width="1800" height="970" loading="lazy" alt="World map of predicted litter decomposition rates in drylands, from 0.1 to 1.25 per year. Rates are lowest in cold regions and highest in warm regions such as the Sahel, India and northern Australia" data-en="World map of predicted litter decomposition rates in drylands, from 0.1 to 1.25 per year. Rates are lowest in cold regions and highest in warm regions such as the Sahel, India and northern Australia" data-es="Mapa mundial de tasas de descomposición estimadas en zonas áridas, de 0,1 a 1,25 por año. Son más bajas en regiones frías y más altas en regiones cálidas como el Sahel, India y el norte de Australia"><figcaption><span lang="en">Predicted litter decomposition rates in global drylands. Decomposition is slowest in purple areas and fastest in orange ones. Areas in grey are not drylands. From Siebenhart et al. (2026), Global Change Biology.</span><span lang="es">Tasas de descomposición estimadas para las zonas áridas del mundo. La descomposición es más lenta en violeta y más rápida en naranja. En gris, las regiones que no son áridas. De Siebenhart et al. (2026), Global Change Biology.</span></figcaption></figure>
+    </article>
+  </div>
+</div></section>
+
+<section id="achala">
+  <img class="wide" src="pampa-de-achala.jpg" width="2000" height="975" loading="lazy" alt="Tussock grassland of Pampa de Achala, with straw-coloured standing dead leaves covering the tussocks" data-en="Tussock grassland of Pampa de Achala, with straw-coloured standing dead leaves covering the tussocks" data-es="Pajonal de Pampa de Achala, con hojas muertas en pie de color pajizo que cubren las matas">
+  <div class="wrap">
+    <h2>Pampa de Achala</h2>
+    <div class="main">
+      <p lang="en">This is my doctoral field site: the mountain grasslands of Quebrada del Condorito National Park, in Córdoba, Argentina.</p>
+      <p lang="es">Es el sitio de estudio de mi doctorado: los pastizales de montaña del Parque Nacional Quebrada del Condorito, en Córdoba, Argentina.</p>
+      <p lang="en">The landscape is dominated by large tussocks of <em>Poa stuckertii</em>. Most of what you see in the photo is standing dead biomass, with some green leaves inside. Solar radiation, fire and grazing shape how much of it accumulates and how it is recycled.</p>
+      <p lang="es">El paisaje está dominado por grandes matas de <em>Poa stuckertii</em>. La mayor parte de lo que se ve en la foto es material muerto en pie, con algunas hojas verdes en el interior. La radiación solar, el fuego y el pastoreo regulan cuánto se acumula y cómo se recicla.</p>
+    </div>
+  </div>
+</section>
+
+<section id="publications"><div class="wrap">
+  <h2 lang="en">Publications</h2>
+  <h2 lang="es">Publicaciones</h2>
+  <ul class="main pubs">
+    <!-- NEW PAPER: copy one <li>...</li> block, paste it here and edit it -->
+    <li>
+      <h3><a href="https://doi.org/10.1111/jvs.70207">From tillers to the ecosystem: Understanding the dynamics of standing dead biomass through leaf demography in a temperate tussock grassland</a></h3>
+      <p><strong>Siebenhart, I. A.</strong>, Biancari, L., Oesterheld, M., Tognetti, P. M., Austin, A. T. (2026). <em>Journal of Vegetation Science</em>, 37(6), e70207.</p>
+    </li>
+    <li>
+      <h3><a href="https://doi.org/10.1111/gcb.70966">Rethinking plant litter decomposition across global drylands</a></h3>
+      <p><strong>Siebenhart, I. A.</strong>, Tognetti, P. M., Sarquis, A., Biancari, L., Ballaré, C. L., Austin, A. T. (2026). <em>Global Change Biology</em>, 32(6), e70966.</p>
+    </li>
+    <li>
+      <h3><a href="https://doi.org/10.64898/2026.03.06.709891">Photodegradation accelerates standing dead litter decomposition in monsoonal mountain grasslands of South America</a></h3>
+      <p>Sarquis, A., <strong>Siebenhart, I. A.</strong>, Méndez, M. S., Austin, A. T. (2026). <em>bioRxiv</em>, preprint.</p>
+    </li>
+    <li>
+      <h3><a href="https://doi.org/10.5194/essd-14-3471-2022">Aridec: an open database of litter mass loss from aridlands worldwide with recommendations on suitable model applications</a></h3>
+      <p>Sarquis, A., <strong>Siebenhart, I. A.</strong>, Austin, A. T., Sierra, C. A. (2022). <em>Earth System Science Data</em>, 14, 3471–3488.</p>
+    </li>
+  </ul>
+</div></section>
+
+<section id="teaching"><div class="wrap">
+  <h2 lang="en">Education and teaching</h2>
+  <h2 lang="es">Formación y docencia</h2>
+  <div class="main">
+    <p lang="en">I studied Environmental Sciences at the University of Buenos Aires, where I am now completing my doctorate with <a href="https://scholar.google.com/citations?user=-K1-y5kAAAAJ">Amy Austin</a> and <a href="https://scholar.google.com/citations?user=BcAg54MAAAAJ">Pedro Tognetti</a>. I also work with <a href="https://scholar.google.com/citations?user=qUO7GYIAAAAJ">Martín Oesterheld</a>.</p>
+    <p lang="es">Estudié Ciencias Ambientales en la Universidad de Buenos Aires, donde estoy terminando el doctorado con <a href="https://scholar.google.com/citations?user=-K1-y5kAAAAJ">Amy Austin</a> y <a href="https://scholar.google.com/citations?user=BcAg54MAAAAJ">Pedro Tognetti</a>. También trabajo con <a href="https://scholar.google.com/citations?user=qUO7GYIAAAAJ">Martín Oesterheld</a>.</p>
+    <p lang="en">Since 2019 I have taught at the <a href="https://www.agro.uba.ar/node/2642">Cátedra de Ecología</a>, Faculty of Agronomy, in the Ecology and Biodiversity courses.</p>
+    <p lang="es">Desde 2019 soy docente de la <a href="https://www.agro.uba.ar/node/2642">cátedra de Ecología</a> de la Facultad de Agronomía, en los cursos de Ecología y Biodiversidad.</p>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2 lang="en">Collaborate</h2>
+  <h2 lang="es">Colaborar</h2>
+  <div class="main">
+    <p lang="en">I am looking for collaborations and would like to work with data from different grasslands around the world. If you have measured standing dead biomass or decomposition at your site, or are interested in doing so, please write to me.</p>
+    <p lang="es">Busco colaboraciones y me interesa trabajar con datos de pastizales de distintos lugares del mundo. Si mediste material muerto en pie o descomposición en tu sitio, o te interesa hacerlo, escribime.</p>
+    <p><a href="mailto:isiebenhart@agro.uba.ar">isiebenhart@agro.uba.ar</a><br>
+    <a href="https://orcid.org/0000-0002-4795-1319">ORCID 0000-0002-4795-1319</a></p>
+    <p>IFEVA, Facultad de Agronomía, Universidad de Buenos Aires, CONICET<br>Buenos Aires, Argentina</p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© 2026 Ignacio A. Siebenhart</div></footer>
+
+<script>
+// Draws the tussocks. The fixed seed gives the same drawing on every visit.
+(function(){
+  let s=11; const r=(a,b)=>{s=(s*16807)%2147483647;return a+(b-a)*s/2147483647};
+  const pick=a=>a[Math.floor(r(0,a.length))], f=n=>n.toFixed(1);
+  const C={live:['#3f6b30','#4f7a3a','#6c9348'],dead:['#d9a93a','#e6c063','#c4912c','#b9a98a','#8f877b'],litter:['#d9bf85','#c4a468','#a5875a','#8a7051','#93897b','#e4d2a4','#75604a']};
+  const layer={dead:'',live:'',litter:''}, G=392;
+  function blade(k,x,y,ang,len,droop,w){
+    const mx=x+Math.sin(ang)*len*.6, my=y-Math.cos(ang)*len*.75;
+    const tx=x+Math.sin(ang)*len*(1+droop*.3), ty=Math.min(y-Math.cos(ang)*len+droop*len*.45,G+12);
+    layer[k]+=`<path fill="${pick(C[k])}" d="M${f(x-w)} ${f(y)}Q${f(mx-w)} ${f(my)} ${f(tx)} ${f(ty)}Q${f(mx+w)} ${f(my)} ${f(x+w)} ${f(y)}z"/>`;
+  }
+  [[600,1],[235,.72],[985,.8],[15,.5],[1190,.55],[415,.42],[800,.4]].forEach(([cx,z])=>{
+    for(let i=0;i<150*z+25;i++){const a=r(-1.35,1.35);blade('dead',cx+a*48*z+r(-12,12)*z,G+r(-4,6),a,r(200,370)*z*(1-Math.abs(a)*.18),Math.abs(a)*r(.4,1.1),r(1.6,3.2)*Math.sqrt(z))}
+    for(let i=0;i<48*z+6;i++){const a=r(-.6,.6);blade('live',cx+a*50*z+r(-10,10)*z,G+r(-2,6),a,r(240,410)*z,Math.abs(a)*r(.2,.8),r(1.6,3)*Math.sqrt(z))}
+  });
+  // Fallen leaves: long tapered blades lying on the soil, drawn from back to front with a small shadow
+  for(let i=0;i<260;i++){
+    const y=G+4+58*i/260, k=.55+.6*i/260, l=r(38,105)*k*(r(0,1)<.5?-1:1), x=r(-40,1240), t=r(-13,13)*k, b=r(-9,9)*k, w=r(1.7,3.5)*k;
+    const leaf=(dy)=>`M${f(x)} ${f(y+dy)}Q${f(x+l*.45)} ${f(y+b-w+dy)} ${f(x+l)} ${f(y+t+dy)}Q${f(x+l*.45)} ${f(y+b+w+dy)} ${f(x)} ${f(y+w*.7+dy)}z`;
+    layer.litter+=`<path fill="#5b4a38" opacity=".35" d="${leaf(2.2*k)}"/><path fill="${pick(C.litter)}" d="${leaf(0)}"/>`;
+  }
+  const svg=document.getElementById('tussock');
+  svg.innerHTML=`<path fill="#a9b9bb" d="M0 330L130 292L290 318L450 270L640 305L820 262L1010 300L1200 276V460H0z"/><path fill="#b9a88b" d="M0 ${G-6}Q300 ${G-20} 600 ${G-6}T1200 ${G-8}V460H0z"/>`+
+    ['dead','live','litter'].map(k=>`<g data-layer="${k}">${layer[k]}</g>`).join('');
+
+  const text={
+    start:{en:'Choose a pool to see its role in the carbon cycle.',es:'Elegí un compartimento para ver su papel en el ciclo del carbono.'},
+    live:{en:'Live leaves take up carbon from the air. When they die, many stay attached to the plant instead of falling.',es:'Las hojas vivas toman carbono del aire. Al morir, muchas quedan unidas a la planta en lugar de caer.'},
+    dead:{en:'Dead leaves, sheaths and culms that remain standing store carbon for a time, exposed to solar radiation, fire and grazing.',es:'Las hojas, vainas y cañas muertas en pie almacenan carbono por un tiempo, expuestas a la radiación solar, el fuego y el pastoreo.'},
+    litter:{en:'Dead material that falls forms the litter layer, where it decomposes in contact with the soil.',es:'El material muerto que cae forma la broza, donde se descompone en contacto con el suelo.'}
+  }, root=document.documentElement, note=document.getElementById('note'), langButton=document.getElementById('lang'), buttons=document.querySelectorAll('[data-part]');
+  let part='start';
+  function show(){
+    const l=root.lang==='es'?'es':'en';
+    note.textContent=text[part][l];
+    langButton.textContent=l==='es'?'English':'Español'; langButton.lang=l==='es'?'en':'es';
+    document.querySelectorAll('img[data-es]').forEach(i=>i.alt=i.dataset[l]);
+  }
+  buttons.forEach(b=>b.addEventListener('click',()=>{
+    const on=b.getAttribute('aria-pressed')!=='true';
+    part=on?b.dataset.part:'start';
+    buttons.forEach(o=>o.setAttribute('aria-pressed',o===b&&on));
+    svg.querySelectorAll('g').forEach(g=>g.classList.toggle('dim',on&&g.dataset.layer!==part));
+    show();
+  }));
+  langButton.addEventListener('click',()=>{
+    root.lang=root.lang==='es'?'en':'es';
+    try{localStorage.setItem('lang',root.lang)}catch(e){}
+    show();
+  });
+  show();
+})();
+</script>
+</body>
+</html>
