@@ -94,13 +94,15 @@ main:focus{outline:none}
 .topics a{color:var(--ink);text-decoration:none;font-weight:600;line-height:1.3;padding:10px 0 10px 12px;border-left:4px solid var(--line)}
 .topics a:hover{border-color:var(--old)}
 .topics a[aria-current]{border-color:var(--straw)}
+section>.gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 20px;margin-top:48px}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover}
 [data-view=achala] .main>h3{margin-top:28px}
 [data-view=achala] .main>h3+h3{margin-top:28px}
 [data-view=achala] .main>h3~p{margin-top:8px}
 main{min-height:60vh}
 @media(max-width:760px){
   .key .wrap,section>.wrap,[data-view=about]>.wrap,article{grid-template-columns:minmax(0,1fr)}
-  .photo{width:240px}
+  .photo{width:240px}section>.gallery{grid-template-columns:minmax(0,1fr)}
   section{padding-top:52px}.intro{padding-top:36px}.intro p{font-size:1.125rem}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
@@ -148,6 +150,10 @@ main{min-height:60vh}
     <p lang="es">Mi tema principal es el <strong>material muerto en pie</strong>: las hojas, vainas y cañas de los pastos que murieron pero siguen en pie. Puede ser la mayor parte de la biomasa aérea de un pastizal, y sin embargo todavía sabemos poco sobre cómo se genera, cuánto persiste y cómo se recicla. Quiero entender su papel en el funcionamiento de estos ecosistemas.</p>
     <p lang="en">I work at the interface between field ecology and global data. Field experiments and monitoring help me understand the mechanisms, and data from many sites help me ask how general they are.</p>
     <p lang="es">Trabajo en la interfaz entre la ecología de campo y los datos globales. Los experimentos y monitoreos a campo me ayudan a entender los mecanismos, y los datos de muchos sitios a preguntarme qué tan generales son.</p>
+    <p lang="en">One idea guides my work: understanding how ecosystems function allows us to better reconcile conservation and production, and to anticipate their responses to global change.</p>
+    <p lang="es">Una idea guía mi trabajo: comprender el funcionamiento de los ecosistemas nos permite conciliar mejor la conservación y la producción, y anticipar sus respuestas frente al cambio global.</p>
+    <p lang="en">I am looking for collaborations and would like to work with data from different grasslands around the world. <a href="#contact">Write to me</a> if you are interested.</p>
+    <p lang="es">Busco colaboraciones y me interesa trabajar con datos de pastizales de distintos lugares del mundo. Si te interesa, <a href="#contact">escribime</a>.</p>
     <p lang="en"><a href="#research/tillers">See my research</a></p>
     <p lang="es"><a href="#research/tillers">Ver mi investigación</a></p>
   </div>
@@ -227,25 +233,26 @@ main{min-height:60vh}
   <div class="wrap">
     <h2>Pampa de Achala</h2>
     <div class="main">
-      <p lang="en">Pampa de Achala is a high plateau in the mountains of Córdoba, central Argentina, between 2000 and 2300 m above sea level. My doctoral field site is there, in Quebrada del Condorito National Park.</p>
-      <p lang="es">Pampa de Achala es una altiplanicie en las sierras de Córdoba, en el centro de Argentina, entre los 2000 y 2300 m s.n.m. Ahí está el sitio de estudio de mi doctorado, en el Parque Nacional Quebrada del Condorito.</p>
-      <p lang="en">The climate is cool and strongly seasonal. About 900 mm of rain fall each year, mostly between October and April, and winters are dry. Fog is common and frost can occur at any time of the year.</p>
-      <p lang="es">El clima es frío y muy estacional. Llueven unos 900 mm por año, sobre todo entre octubre y abril, y los inviernos son secos. La niebla es frecuente y puede helar en cualquier época del año.</p>
-      <p lang="en">The vegetation is a mosaic of tussock grasslands, grazing lawns, <em>Polylepis australis</em> woodlands and rocky outcrops.</p>
-      <p lang="es">La vegetación es un mosaico de pajonales, céspedes de pastoreo, bosques de tabaquillo (<em>Polylepis australis</em>) y afloramientos rocosos.</p>
-      <h3 lang="en">Thick tussock grasslands</h3>
-      <h3 lang="es">Pajonales gruesos</h3>
-      <p lang="en">Dominated by <em>Poa stuckertii</em>, a large grass with wide leaves, they grow mainly in moister areas. They accumulate large amounts of standing dead biomass and are the focus of my doctorate.</p>
-      <p lang="es">Dominados por <em>Poa stuckertii</em>, un pasto grande de hojas anchas, crecen sobre todo en los ambientes más húmedos. Acumulan mucho material muerto en pie y son el foco de mi doctorado.</p>
-      <h3 lang="en">Thin tussock grasslands</h3>
-      <h3 lang="es">Pajonales finos</h3>
-      <p lang="en">Dominated by fine-leaved grasses such as <em>Deyeuxia hieronymi</em> and <em>Festuca</em> species, they grow in drier areas. We compared <em>Deyeuxia hieronymi</em> and <em>Poa stuckertii</em> in our photodegradation experiment.</p>
-      <p lang="es">Dominados por pastos de hojas finas como <em>Deyeuxia hieronymi</em> y especies de <em>Festuca</em>, crecen en ambientes con menor humedad. En el experimento de fotodegradación comparamos <em>Deyeuxia hieronymi</em> con <em>Poa stuckertii</em>.</p>
-      <h3 lang="en">Fire and grazing</h3>
-      <h3 lang="es">Fuego y pastoreo</h3>
-      <p lang="en">Under low grazing pressure, tussocks expand and dead material builds up. Under high stocking rates and fire, they turn into short grazing lawns. The park uses livestock grazing as a management tool, partly to limit the build-up of flammable standing dead biomass.</p>
-      <p lang="es">Con poca carga ganadera, las matas se expanden y el material muerto se acumula. Con cargas altas y fuego, los pajonales se transforman en céspedes cortos. El Parque usa el pastoreo con ganado como herramienta de manejo, en parte para limitar la acumulación de material muerto en pie, que es inflamable.</p>
+      <p lang="en">I first came to Pampa de Achala in 2019 and was amazed by its landscape: a sea of standing dead grass. That first trip is what made me want to work here.</p>
+      <p lang="es">Llegué por primera vez a Pampa de Achala en 2019 y me maravilló su paisaje: un mar de pasto muerto en pie. Ese primer viaje fue lo que me hizo querer trabajar acá.</p>
+      <p lang="en">It is a high plateau in the mountains of Córdoba, central Argentina, and the field site of my doctorate. It is a unique ecosystem, with endemic species and a long history of grazing, and a key source of water for the region. Quebrada del Condorito National Park protects part of it.</p>
+      <p lang="es">Es una altiplanicie en las sierras de Córdoba, en el centro de Argentina, y el sitio de estudio de mi doctorado. Es un ecosistema único, con especies endémicas y una larga historia de pastoreo, y una reserva de agua clave para la región. El Parque Nacional Quebrada del Condorito protege una parte.</p>
+      <p lang="en">The climate is subhumid, with dry winters and rainy summers. The landscape is a mosaic shaped by fire and grazing: thick tussock grasslands of <em>Poa stuckertii</em>, where standing dead biomass accumulates the most, thin tussock grasslands of <em>Deyeuxia hieronymi</em>, short grazing lawns, <em>Polylepis australis</em> woodlands and rocky outcrops.</p>
+      <p lang="es">El clima es subhúmedo, con inviernos secos y veranos lluviosos. El paisaje es un mosaico modelado por el fuego y el pastoreo: pajonales gruesos de <em>Poa stuckertii</em>, donde más se acumula el muerto en pie, pajonales finos de <em>Deyeuxia hieronymi</em>, céspedes de pastoreo, bosques de tabaquillo (<em>Polylepis australis</em>) y afloramientos rocosos.</p>
+      <h3 lang="en">Working with the national park</h3>
+      <h3 lang="es">Trabajo con el Parque Nacional</h3>
+      <p lang="en">Since 2019 our group has carried out a research project together with the park. Understanding how dead biomass accumulates helps to think about fire, grazing and conservation in these grasslands. We share our results with park rangers and fire brigades, and in July 2026 I gave a talk at the visitor center about seven years of research in Achala.</p>
+      <p lang="es">Desde 2019 nuestro grupo lleva adelante un proyecto de investigación en conjunto con el Parque. Entender cómo se acumula la biomasa muerta ayuda a pensar el fuego, el pastoreo y la conservación de estos pastizales. Compartimos los resultados con guardaparques y brigadistas, y en julio de 2026 di una charla en el centro de visitantes sobre siete años de investigación en Achala.</p>
     </div>
+  </div>
+  <!-- PHOTOS: upload a photo with one of these file names and it appears here. If the file does not exist, its place stays hidden -->
+  <div class="wrap gallery">
+    <figure><img src="achala-campo.jpg" onerror="this.parentNode.remove()" alt="Field work among the tussocks" data-en="Field work among the tussocks" data-es="Trabajo de campo entre las matas"><figcaption><span lang="en">Field work among the tussocks</span><span lang="es">Trabajo de campo entre las matas</span></figcaption></figure>
+    <figure><img src="achala-charla.jpg" onerror="this.parentNode.remove()" alt="Talk at the visitor center of the national park" data-en="Talk at the visitor center of the national park" data-es="Charla en el centro de visitantes del Parque Nacional"><figcaption><span lang="en">Talk at the visitor center of the national park</span><span lang="es">Charla en el centro de visitantes del Parque Nacional</span></figcaption></figure>
+    <figure><img src="achala-pajonal-fino.jpg" onerror="this.parentNode.remove()" alt="Thin tussock grassland of Deyeuxia hieronymi" data-en="Thin tussock grassland of Deyeuxia hieronymi" data-es="Pajonal fino de Deyeuxia hieronymi"><figcaption><span lang="en">Thin tussock grassland of <em>Deyeuxia hieronymi</em></span><span lang="es">Pajonal fino de <em>Deyeuxia hieronymi</em></span></figcaption></figure>
+    <figure><img src="achala-cesped.jpg" onerror="this.parentNode.remove()" alt="Grazing lawn" data-en="Grazing lawn" data-es="Césped de pastoreo"><figcaption><span lang="en">Grazing lawn</span><span lang="es">Césped de pastoreo</span></figcaption></figure>
+    <figure><img src="achala-tabaquillo.jpg" onerror="this.parentNode.remove()" alt="Polylepis australis woodland" data-en="Polylepis australis woodland" data-es="Bosque de tabaquillo"><figcaption><span lang="en"><em>Polylepis australis</em> woodland</span><span lang="es">Bosque de tabaquillo</span></figcaption></figure>
+    <figure><img src="achala-paisaje.jpg" onerror="this.parentNode.remove()" alt="Pampa de Achala" data-en="Pampa de Achala" data-es="Pampa de Achala"><figcaption><span lang="en">Pampa de Achala</span><span lang="es">Pampa de Achala</span></figcaption></figure>
   </div>
 </section>
 
@@ -277,8 +284,8 @@ main{min-height:60vh}
   <h2 lang="en">Education and teaching</h2>
   <h2 lang="es">Formación y docencia</h2>
   <div class="main">
-    <p lang="en">I studied Environmental Sciences at the University of Buenos Aires, where I am now completing my doctorate with <a href="https://scholar.google.com/citations?user=-K1-y5kAAAAJ">Amy Austin</a> and <a href="https://scholar.google.com/citations?user=BcAg54MAAAAJ">Pedro Tognetti</a>. I also work with <a href="https://scholar.google.com/citations?user=qUO7GYIAAAAJ">Martín Oesterheld</a>.</p>
-    <p lang="es">Estudié Ciencias Ambientales en la Universidad de Buenos Aires, donde estoy terminando el doctorado con <a href="https://scholar.google.com/citations?user=-K1-y5kAAAAJ">Amy Austin</a> y <a href="https://scholar.google.com/citations?user=BcAg54MAAAAJ">Pedro Tognetti</a>. También trabajo con <a href="https://scholar.google.com/citations?user=qUO7GYIAAAAJ">Martín Oesterheld</a>.</p>
+    <p lang="en">I studied Environmental Sciences at the University of Buenos Aires, where I am now completing my doctorate with <a href="https://scholar.google.com/citations?user=-K1-y5kAAAAJ">Amy Austin</a> and <a href="https://scholar.google.com/citations?user=BcAg54MAAAAJ">Pedro Tognetti</a> as supervisors and <a href="https://scholar.google.com/citations?user=qUO7GYIAAAAJ">Martín Oesterheld</a> as advisor.</p>
+    <p lang="es">Estudié Ciencias Ambientales en la Universidad de Buenos Aires, donde estoy terminando el doctorado con <a href="https://scholar.google.com/citations?user=-K1-y5kAAAAJ">Amy Austin</a> y <a href="https://scholar.google.com/citations?user=BcAg54MAAAAJ">Pedro Tognetti</a> como directores y <a href="https://scholar.google.com/citations?user=qUO7GYIAAAAJ">Martín Oesterheld</a> como consejero de estudios.</p>
     <p lang="en">Since 2019 I have taught at the <a href="https://www.agro.uba.ar/node/2642">Cátedra de Ecología</a>, Faculty of Agronomy, in the Ecology and Biodiversity courses.</p>
     <p lang="es">Desde 2019 soy docente de la <a href="https://www.agro.uba.ar/node/2642">cátedra de Ecología</a> de la Facultad de Agronomía, en los cursos de Ecología y Biodiversidad.</p>
   </div>
@@ -288,8 +295,10 @@ main{min-height:60vh}
   <h2 lang="en">Collaborate</h2>
   <h2 lang="es">Colaborar</h2>
   <div class="main">
-    <p lang="en">I am looking for collaborations and would like to work with data from different grasslands around the world. If you have measured standing dead biomass or decomposition at your site, or are interested in doing so, please write to me.</p>
-    <p lang="es">Busco colaboraciones y me interesa trabajar con datos de pastizales de distintos lugares del mundo. Si mediste material muerto en pie o descomposición en tu sitio, o te interesa hacerlo, escribime.</p>
+    <p lang="en">I am looking for collaborations and would like to work with data from different grasslands around the world. I am especially interested in sites where live and standing dead biomass were measured separately, and in decomposition rates in general.</p>
+    <p lang="en">I am also open to other projects related to these topics. If you have data, a site or an idea, write to me.</p>
+    <p lang="es">Busco colaboraciones y me interesa trabajar con datos de pastizales de distintos lugares del mundo. Me interesan sobre todo sitios donde se haya medido por separado la biomasa viva y la muerta en pie, y tasas de descomposición en general.</p>
+    <p lang="es">También estoy abierto a otros proyectos relacionados con estos temas. Si tenés datos, un sitio o una idea, escribime.</p>
     <p><a href="mailto:isiebenhart@agro.uba.ar">isiebenhart@agro.uba.ar</a><br>
     <a href="https://orcid.org/0000-0002-4795-1319">ORCID 0000-0002-4795-1319</a></p>
     <p>IFEVA, Facultad de Agronomía, Universidad de Buenos Aires, CONICET<br>Buenos Aires, Argentina</p>
