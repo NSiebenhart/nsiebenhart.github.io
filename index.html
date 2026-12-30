@@ -70,6 +70,10 @@ html[lang=en] body [lang=es]:not([data-keep]),html[lang=es] body [lang=en]:not([
 img{max-width:100%;height:auto;display:block}
 [data-view=about]>.wrap{grid-template-columns:300px minmax(0,1fr);align-items:center}
 [data-view=about] h2{margin-bottom:16px}
+.links{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:4px 22px;font-family:var(--head)}
+.links a{display:inline-flex;align-items:center;gap:8px;min-height:36px;color:var(--ink);text-decoration:none;font-weight:600;font-size:1rem}
+.links a:hover{text-decoration:underline}
+.links svg{width:22px;height:22px;flex:none;fill:none;stroke:var(--link);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .wide{width:100%;height:clamp(260px,44vw,620px);object-fit:cover;margin-bottom:40px}
 article{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:20px 40px;padding-bottom:56px}
 article:last-child{padding-bottom:0}
@@ -117,7 +121,7 @@ main{min-height:60vh}
     <a href="#achala"><span lang="en">Pampa de Achala</span><span lang="es">Pampa de Achala</span></a>
     <a href="#publications"><span lang="en">Publications</span><span lang="es">Publicaciones</span></a>
     <a href="#teaching"><span lang="en">Education and teaching</span><span lang="es">Formación y docencia</span></a>
-    <a href="#contact"><span lang="en">Collaborate</span><span lang="es">Colaborar</span></a>
+    <a href="#contact"><span lang="en">Contact</span><span lang="es">Contacto</span></a>
     <button type="button" id="lang" lang="es" data-keep>Español</button>
   </nav>
   <div class="wrap intro">
@@ -138,22 +142,26 @@ main{min-height:60vh}
 
 <main tabindex="-1">
 <section data-view="about"><div class="wrap">
-  <img class="photo" src="portrait.jpg" width="640" height="800" alt="Ignacio Siebenhart in the tussock grasslands of Pampa de Achala" data-en="Ignacio Siebenhart in the tussock grasslands of Pampa de Achala" data-es="Ignacio Siebenhart en los pastizales de Pampa de Achala">
+  <div class="side">
+    <img class="photo" src="portrait.jpg" width="640" height="800" alt="Ignacio Siebenhart in the tussock grasslands of Pampa de Achala" data-en="Ignacio Siebenhart in the tussock grasslands of Pampa de Achala" data-es="Ignacio Siebenhart en los pastizales de Pampa de Achala">
+    <ul class="links">
+      <li><a href="mailto:isiebenhart@agro.uba.ar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h18v13H3zM3 6.5l9 7 9-7"/></svg>Email</a></li>
+      <li><a href="https://scholar.google.com/scholar?q=author%3A%22Siebenhart%22"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4L1.5 9.5 12 15l10.500-5.500zM6 12v5c3 2.500 9 2.500 12 0v-5M21 10v6"/></svg>Google Scholar</a></li>
+      <li><a href="https://orcid.org/0000-0002-4795-1319"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM14 10h4M14 14h4M5.800 16c.4-2 5-2 5.400 0"/><circle cx="8.500" cy="10.500" r="1.900"/></svg>ORCID</a></li>
+      <li><a href="https://github.com/NSiebenhart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6M13.500 4l-3 16"/></svg>GitHub</a></li>
+    </ul>
+  </div>
   <div class="main">
     <h2 lang="en">About</h2>
     <h2 lang="es">Sobre mí</h2>
-    <p lang="en">I am a grassland ecologist and <a href="https://www.conicet.gov.ar/">CONICET</a> doctoral fellow at <a href="http://www.ifeva.edu.ar/">IFEVA</a>, <a href="https://www.agro.uba.ar/">Faculty of Agronomy, University of Buenos Aires</a>, Argentina.</p>
-    <p lang="en">I am interested in the ecosystem functioning of grasslands, and in how plants, climate, fire and grazing regulate carbon storage, transfer and recycling, from individual leaves and tillers to global patterns across continents.</p>
-    <p lang="es">Soy ecólogo de pastizales y becario doctoral de <a href="https://www.conicet.gov.ar/">CONICET</a> en el <a href="http://www.ifeva.edu.ar/">IFEVA</a>, <a href="https://www.agro.uba.ar/">Facultad de Agronomía, Universidad de Buenos Aires</a>, Argentina.</p>
-    <p lang="es">Me interesa el funcionamiento ecosistémico de los pastizales, y cómo las plantas, el clima, el fuego y el pastoreo regulan el almacenamiento, la transferencia y el reciclaje de carbono, desde hojas y macollos individuales hasta patrones globales entre continentes.</p>
-    <p lang="en">My main focus is <strong>standing dead biomass</strong>: the leaves, sheaths and culms of grasses that have died but remain standing. It can make up most of the aboveground biomass of a grassland, yet we still know little about how it is formed, how long it persists and how it is recycled. I want to understand its role in the functioning of these ecosystems.</p>
-    <p lang="es">Mi tema principal es el <strong>material muerto en pie</strong>: las hojas, vainas y cañas de los pastos que murieron pero siguen en pie. Puede ser la mayor parte de la biomasa aérea de un pastizal, y sin embargo todavía sabemos poco sobre cómo se genera, cuánto persiste y cómo se recicla. Quiero entender su papel en el funcionamiento de estos ecosistemas.</p>
+    <p lang="en">I am a grassland ecologist and <a href="https://www.conicet.gov.ar/">CONICET</a> doctoral fellow at <a href="http://www.ifeva.edu.ar/">IFEVA</a>, <a href="https://www.agro.uba.ar/">Faculty of Agronomy, University of Buenos Aires</a>, Argentina. I work in ecosystem ecology and biogeochemistry, and my goal is to understand how grasslands function, so that we can better reconcile conservation and production and anticipate their responses to global change.</p>
+    <p lang="es">Soy ecólogo de pastizales y becario doctoral de <a href="https://www.conicet.gov.ar/">CONICET</a> en el <a href="http://www.ifeva.edu.ar/">IFEVA</a>, <a href="https://www.agro.uba.ar/">Facultad de Agronomía, Universidad de Buenos Aires</a>, Argentina. Trabajo en ecología de ecosistemas y biogeoquímica, y mi objetivo es comprender el funcionamiento de los pastizales, para conciliar mejor la conservación y la producción y anticipar sus respuestas frente al cambio global.</p>
+    <p lang="en">My main focus is <strong>standing dead biomass</strong>: the leaves, sheaths and culms of grasses that have died but remain standing. It can make up most of the aboveground biomass of a grassland, yet we still know little about how it is formed, how long it persists and how it is recycled.</p>
+    <p lang="es">Mi tema principal es el <strong>material muerto en pie</strong>: las hojas, vainas y cañas de los pastos que murieron pero siguen en pie. Puede ser la mayor parte de la biomasa aérea de un pastizal, y sin embargo todavía sabemos poco sobre cómo se genera, cuánto persiste y cómo se recicla.</p>
     <p lang="en">I work at the interface between field ecology and global data. Field experiments and monitoring help me understand the mechanisms, and data from many sites help me ask how general they are.</p>
     <p lang="es">Trabajo en la interfaz entre la ecología de campo y los datos globales. Los experimentos y monitoreos a campo me ayudan a entender los mecanismos, y los datos de muchos sitios a preguntarme qué tan generales son.</p>
-    <p lang="en">One idea guides my work: understanding how ecosystems function allows us to better reconcile conservation and production, and to anticipate their responses to global change.</p>
-    <p lang="es">Una idea guía mi trabajo: comprender el funcionamiento de los ecosistemas nos permite conciliar mejor la conservación y la producción, y anticipar sus respuestas frente al cambio global.</p>
-    <p lang="en">I am looking for collaborations and would like to work with data from different grasslands around the world. <a href="#contact">Write to me</a> if you are interested.</p>
-    <p lang="es">Busco colaboraciones y me interesa trabajar con datos de pastizales de distintos lugares del mundo. Si te interesa, <a href="#contact">escribime</a>.</p>
+    <p lang="en">I am looking for collaborations and data from grasslands around the world. <a href="#contact">Write to me</a> if you are interested.</p>
+    <p lang="es">Busco colaboraciones y datos de pastizales de distintos lugares del mundo. Si te interesa, <a href="#contact">escribime</a>.</p>
     <p lang="en"><a href="#research/tillers">See my research</a></p>
     <p lang="es"><a href="#research/tillers">Ver mi investigación</a></p>
   </div>
@@ -214,14 +222,14 @@ main{min-height:60vh}
       <div>
         <h3 lang="en">Litter decomposition in global drylands</h3>
         <h3 lang="es">Descomposición en las zonas áridas del mundo</h3>
-        <p lang="en">What controls decomposition in drylands? I took part in building <a href="https://doi.org/10.5281/zenodo.6600345">aridec</a>, an open database that brings together decomposition studies from aridlands worldwide, and we used field data from six continents to map decomposition rates.</p>
-        <p lang="es">¿Qué controla la descomposición en las zonas áridas? Participé en la construcción de <a href="https://doi.org/10.5281/zenodo.6600345">aridec</a>, una base de datos abierta que reúne estudios de descomposición de zonas áridas de todo el mundo, y usamos datos de campo de seis continentes para mapear las tasas de descomposición.</p>
+        <p lang="en">What controls decomposition in drylands? I took part in building <a href="https://doi.org/10.5281/zenodo.6600345">aridec</a>, an open database led by Agustín Sarquis that brings together decomposition studies from aridlands worldwide, and we used field data from six continents to map decomposition rates.</p>
+        <p lang="es">¿Qué controla la descomposición en las zonas áridas? Participé en la construcción de <a href="https://doi.org/10.5281/zenodo.6600345">aridec</a>, una base de datos abierta liderada por Agustín Sarquis que reúne estudios de descomposición de zonas áridas de todo el mundo, y usamos datos de campo de seis continentes para mapear las tasas de descomposición.</p>
         <p lang="en">We found that aridity alone is not a good predictor of decomposition rates. Mean annual temperature, precipitation variability, cloud cover and the synchrony between the warm and the wet season explained them better. Decomposition is faster in monsoonal climates, where rain falls in the warm season.</p>
         <p lang="en">This means that aridity limits how much plants grow, but not necessarily how fast carbon is released. Models based only on water availability may underestimate decomposition and overestimate carbon storage in drylands.</p>
         <p lang="es">Encontramos que la aridez por sí sola no es un buen predictor de las tasas de descomposición. Las explicaron mejor la temperatura media anual, la variabilidad de la precipitación, la nubosidad y la sincronía entre la estación cálida y la húmeda. La descomposición es más rápida en climas monzónicos, donde llueve en la estación cálida.</p>
         <p lang="es">Esto significa que la aridez limita cuánto crecen las plantas, pero no necesariamente qué tan rápido se libera el carbono. Los modelos basados solo en la disponibilidad de agua pueden subestimar la descomposición y sobrestimar el almacenamiento de carbono en zonas áridas.</p>
-        <p lang="en"><a href="https://doi.org/10.1111/gcb.70966">Read the paper in Global Change Biology</a></p>
-        <p lang="es"><a href="https://doi.org/10.1111/gcb.70966">Leer el paper en Global Change Biology</a></p>
+        <p lang="en"><a href="https://doi.org/10.1111/gcb.70966">Read the paper in Global Change Biology</a><br><a href="https://doi.org/10.5194/essd-14-3471-2022">Read the aridec paper in Earth System Science Data</a><br><a href="https://doi.org/10.5281/zenodo.6600345">Access the aridec database on Zenodo</a></p>
+        <p lang="es"><a href="https://doi.org/10.1111/gcb.70966">Leer el paper en Global Change Biology</a><br><a href="https://doi.org/10.5194/essd-14-3471-2022">Leer el paper de aridec en Earth System Science Data</a><br><a href="https://doi.org/10.5281/zenodo.6600345">Acceder a la base de datos aridec en Zenodo</a></p>
       </div>
       <figure><img src="drylands-map.jpg" width="1800" height="970" loading="lazy" alt="World map of predicted litter decomposition rates in drylands, from 0.1 to 1.25 per year. Rates are lowest in cold regions and highest in warm regions such as the Sahel, India and northern Australia" data-en="World map of predicted litter decomposition rates in drylands, from 0.1 to 1.25 per year. Rates are lowest in cold regions and highest in warm regions such as the Sahel, India and northern Australia" data-es="Mapa mundial de tasas de descomposición estimadas en zonas áridas, de 0,1 a 1,25 por año. Son más bajas en regiones frías y más altas en regiones cálidas como el Sahel, India y el norte de Australia"><figcaption><span lang="en">Predicted litter decomposition rates in global drylands. Decomposition is slowest in purple areas and fastest in orange ones. Areas in grey are not drylands. From Siebenhart et al. (2026), Global Change Biology.</span><span lang="es">Tasas de descomposición estimadas para las zonas áridas del mundo. La descomposición es más lenta en violeta y más rápida en naranja. En gris, las regiones que no son áridas. De Siebenhart et al. (2026), Global Change Biology.</span></figcaption></figure>
     </article>
@@ -286,21 +294,25 @@ main{min-height:60vh}
   <div class="main">
     <p lang="en">I studied Environmental Sciences at the University of Buenos Aires, where I am now completing my doctorate with <a href="https://scholar.google.com/citations?user=-K1-y5kAAAAJ">Amy Austin</a> and <a href="https://scholar.google.com/citations?user=BcAg54MAAAAJ">Pedro Tognetti</a> as supervisors and <a href="https://scholar.google.com/citations?user=qUO7GYIAAAAJ">Martín Oesterheld</a> as advisor.</p>
     <p lang="es">Estudié Ciencias Ambientales en la Universidad de Buenos Aires, donde estoy terminando el doctorado con <a href="https://scholar.google.com/citations?user=-K1-y5kAAAAJ">Amy Austin</a> y <a href="https://scholar.google.com/citations?user=BcAg54MAAAAJ">Pedro Tognetti</a> como directores y <a href="https://scholar.google.com/citations?user=qUO7GYIAAAAJ">Martín Oesterheld</a> como consejero de estudios.</p>
-    <p lang="en">Since 2019 I have taught at the <a href="https://www.agro.uba.ar/node/2642">Cátedra de Ecología</a>, Faculty of Agronomy, in the Ecology and Biodiversity courses.</p>
-    <p lang="es">Desde 2019 soy docente de la <a href="https://www.agro.uba.ar/node/2642">cátedra de Ecología</a> de la Facultad de Agronomía, en los cursos de Ecología y Biodiversidad.</p>
+    <p lang="en">Since 2019 I have taught at the <a href="https://www.agro.uba.ar/node/2642">Cátedra de Ecología</a>, Faculty of Agronomy, in the undergraduate courses in Ecology and Biodiversity. I also take part in a graduate course on statistics applied to biological research.</p>
+    <p lang="es">Desde 2019 soy docente de la <a href="https://www.agro.uba.ar/node/2642">cátedra de Ecología</a> de la Facultad de Agronomía, en los cursos de grado de Ecología y Biodiversidad. También participo en un curso de posgrado de estadística aplicada a la investigación biológica.</p>
   </div>
 </div></section>
 
 <section data-view="contact"><div class="wrap">
-  <h2 lang="en">Collaborate</h2>
-  <h2 lang="es">Colaborar</h2>
+  <h2 lang="en">Contact</h2>
+  <h2 lang="es">Contacto</h2>
   <div class="main">
     <p lang="en">I am looking for collaborations and would like to work with data from different grasslands around the world. I am especially interested in sites where live and standing dead biomass were measured separately, and in decomposition rates in general.</p>
     <p lang="en">I am also open to other projects related to these topics. If you have data, a site or an idea, write to me.</p>
     <p lang="es">Busco colaboraciones y me interesa trabajar con datos de pastizales de distintos lugares del mundo. Me interesan sobre todo sitios donde se haya medido por separado la biomasa viva y la muerta en pie, y tasas de descomposición en general.</p>
     <p lang="es">También estoy abierto a otros proyectos relacionados con estos temas. Si tenés datos, un sitio o una idea, escribime.</p>
-    <p><a href="mailto:isiebenhart@agro.uba.ar">isiebenhart@agro.uba.ar</a><br>
-    <a href="https://orcid.org/0000-0002-4795-1319">ORCID 0000-0002-4795-1319</a></p>
+    <ul class="links">
+      <li><a href="mailto:isiebenhart@agro.uba.ar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h18v13H3zM3 6.5l9 7 9-7"/></svg>isiebenhart@agro.uba.ar</a></li>
+      <li><a href="https://scholar.google.com/scholar?q=author%3A%22Siebenhart%22"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4L1.5 9.5 12 15l10.500-5.500zM6 12v5c3 2.500 9 2.500 12 0v-5M21 10v6"/></svg>Google Scholar</a></li>
+      <li><a href="https://orcid.org/0000-0002-4795-1319"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM14 10h4M14 14h4M5.800 16c.4-2 5-2 5.400 0"/><circle cx="8.500" cy="10.500" r="1.900"/></svg>ORCID</a></li>
+      <li><a href="https://github.com/NSiebenhart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6M13.500 4l-3 16"/></svg>GitHub</a></li>
+    </ul>
     <p>IFEVA, Facultad de Agronomía, Universidad de Buenos Aires, CONICET<br>Buenos Aires, Argentina</p>
   </div>
 </div></section>
